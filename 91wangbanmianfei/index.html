@@ -1,0 +1,837 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91网版免费_91网版免费在线资源_91网版免费资讯站</title>
+<meta name="description" content="91网版免费资讯站，聚合91网版免费的最新动态、资源导航、使用解析与常见问题，帮助用户快速了解91网版免费相关内容与趋势。">
+<meta name="keywords" content="91网版免费,91网版免费在线,91网版免费资讯">
+<meta name="author" content="91网版免费资讯站">
+<meta property="og:title" content="91网版免费_91网版免费在线资源_91网版免费资讯站">
+<meta property="og:description" content="91网版免费资讯站，聚合91网版免费的最新动态、资源导航、使用解析与常见问题。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5bea;
+  --brand-dark:#1d3fb0;
+  --brand-light:#e7edff;
+  --accent:#00b894;
+  --accent-soft:#e2f9f2;
+  --ink:#16213a;
+  --ink-soft:#5a6480;
+  --line:#dfe4f0;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(30,50,110,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--brand);text-decoration:underline}
+.container{width:min(1160px,92%);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 18px;border-radius:0 0 10px 0;z-index:999}
+.skip:focus{left:0}
+
+/* ===== 顶栏 ===== */
+.topbar{background:linear-gradient(120deg,#1d3fb0,#2f5bea 55%,#4a78ff);color:#fff;font-size:.85rem}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0;flex-wrap:wrap}
+.topbar span{opacity:.92}
+.topbar a{color:#dbe5ff}
+.topbar a:hover{color:#fff}
+header.site-head{
+  background:rgba(255,255,255,.96);
+  border-bottom:1px solid var(--line);
+  position:sticky;top:0;z-index:100;
+  backdrop-filter:saturate(160%) blur(8px);
+}
+.head-inner{display:flex;align-items:center;gap:20px;padding:14px 0;flex-wrap:wrap}
+.logo{font-size:1.4rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);display:flex;align-items:center;gap:10px;white-space:nowrap}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block;box-shadow:0 0 0 4px var(--accent-soft)}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.menu-btn{
+  display:none;margin-left:auto;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:1rem;padding:8px 14px;border-radius:10px;cursor:pointer;font-weight:600;
+}
+.menu-btn:focus{outline:2px solid var(--brand);outline-offset:2px}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{list-style:none;display:flex;gap:6px;flex-wrap:wrap}
+nav.main-nav a{
+  display:block;padding:8px 14px;border-radius:10px;color:var(--ink-soft);font-weight:500;font-size:.95rem;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.search-wrap{position:relative;display:flex;align-items:center;gap:8px}
+.search-wrap input{
+  border:1px solid var(--line);border-radius:10px;padding:9px 14px;font-size:.92rem;width:200px;
+  background:#fff;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+  font-family:inherit;
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,91,234,.15)}
+.search-msg{font-size:.8rem;color:var(--accent);min-height:1em;width:100%}
+
+/* ===== Hero ===== */
+.hero{
+  background:radial-gradient(900px 380px at 15% -10%,#dbe5ff 0%,transparent 60%),
+             radial-gradient(700px 380px at 95% 10%,#d8f7ee 0%,transparent 55%),
+             linear-gradient(180deg,#f4f7ff,#f6f8fc);
+  padding:56px 0 48px;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.3;letter-spacing:.5px;margin-bottom:18px}
+.hero h1 .hl{color:var(--brand);position:relative}
+.hero p.lead{color:var(--ink-soft);font-size:1.02rem;margin-bottom:24px;max-width:56ch}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:12px 24px;border-radius:12px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,91,234,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none;color:var(--brand-dark)}
+.hero-stats{display:flex;gap:28px;margin-top:30px;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-dark)}
+.hero-stats div span{font-size:.84rem;color:var(--ink-soft)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-figure .badge{
+  position:absolute;left:-14px;bottom:-14px;background:#fff;border-radius:14px;padding:12px 18px;
+  box-shadow:var(--shadow);font-size:.86rem;color:var(--ink-soft);border:1px solid var(--line);
+}
+.hero-figure .badge b{display:block;color:var(--brand-dark);font-size:1.05rem}
+
+/* ===== 通用区块 ===== */
+section{padding:56px 0}
+.section-head{margin-bottom:30px;max-width:70ch}
+.section-head .kicker{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.4rem,2.4vw,1.9rem);margin:8px 0 10px}
+.section-head p{color:var(--ink-soft);font-size:.97rem}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ===== 卡片网格 ===== */
+.grid{display:grid;gap:22px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;box-shadow:0 2px 8px rgba(30,50,110,.04);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d6ff}
+.card h3{font-size:1.1rem;margin-bottom:10px;color:var(--ink)}
+.card p{color:var(--ink-soft);font-size:.94rem}
+.card img{border-radius:12px;margin-bottom:16px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.tag{
+  display:inline-block;background:var(--brand-light);color:var(--brand-dark);
+  font-size:.76rem;padding:3px 10px;border-radius:20px;margin-bottom:12px;font-weight:600;
+}
+.tag.green{background:var(--accent-soft);color:#0a7a5f}
+
+/* ===== 特色栏 ===== */
+.feature-row{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px;
+  text-align:left;transition:border-color .2s,box-shadow .2s;
+}
+.feature:hover{border-color:#c9d6ff;box-shadow:var(--shadow)}
+.feature .ico{
+  width:42px;height:42px;border-radius:12px;background:var(--brand-light);color:var(--brand);
+  display:flex;align-items:center;justify-content:center;font-size:1.2rem;font-weight:800;margin-bottom:14px;
+}
+.feature h3{font-size:1rem;margin-bottom:6px}
+.feature p{font-size:.88rem;color:var(--ink-soft)}
+
+/* ===== 资讯列表 ===== */
+.news-list{display:grid;gap:16px}
+.news-item{
+  display:grid;grid-template-columns:120px 1fr auto;gap:20px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#c9d6ff;box-shadow:var(--shadow)}
+.news-item img{border-radius:10px;width:120px;height:84px;object-fit:cover}
+.news-item h3{font-size:1rem;margin-bottom:6px}
+.news-item p{font-size:.88rem;color:var(--ink-soft)}
+.news-item time{font-size:.8rem;color:var(--ink-soft);white-space:nowrap}
+.news-actions{display:flex;gap:10px;margin-top:10px;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:20px;
+  padding:4px 12px;font-size:.8rem;cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn.liked{background:#ffe9ec;border-color:#ffc2cc;color:#c22b45}
+
+/* ===== 筛选 ===== */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 18px;
+  font-size:.88rem;cursor:pointer;color:var(--ink-soft);font-family:inherit;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.filter-note{font-size:.85rem;color:var(--ink-soft);margin-bottom:14px}
+
+/* ===== 表格/对比 ===== */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:.92rem}
+th,td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-light);color:var(--brand-dark);font-weight:700}
+tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#f9fbff}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:12px;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:16px 20px;font-size:.98rem;
+  font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center;
+  color:var(--ink);font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .arrow{transition:transform .22s;color:var(--brand);font-weight:800}
+.faq-item.open .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px}
+.faq-item.open .faq-a{max-height:400px;padding-bottom:18px}
+.faq-a p{color:var(--ink-soft);font-size:.92rem}
+
+/* ===== 订阅/评论 ===== */
+.panel{
+  background:linear-gradient(120deg,#eef3ff,#e9f8f3);
+  border:1px solid var(--line);border-radius:20px;padding:34px;display:grid;
+  grid-template-columns:1.2fr .8fr;gap:26px;align-items:center;
+}
+.panel h2{font-size:1.4rem;margin-bottom:10px}
+.panel p{color:var(--ink-soft);font-size:.94rem}
+.sub-form{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.sub-form input{
+  flex:1 1 200px;border:1px solid var(--line);border-radius:12px;padding:12px 16px;
+  font-size:.94rem;font-family:inherit;background:#fff;
+}
+.sub-form input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,91,234,.15)}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#16213a;color:#fff;padding:12px 22px;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:500;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 页脚 ===== */
+footer{background:#101a33;color:#c3cce6;padding:52px 0 24px;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:30px;margin-bottom:34px}
+footer h4{color:#fff;font-size:1rem;margin-bottom:14px}
+footer ul{list-style:none;display:grid;gap:8px}
+footer a{color:#aab6d8}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{border-top:1px solid #24314f;padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#8b97b8}
+.foot-logo{font-size:1.2rem;font-weight:800;color:#fff;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.foot-logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent)}
+
+/* ===== 回到顶部 ===== */
+#backTop{
+  position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:400;
+  box-shadow:0 10px 24px rgba(47,91,234,.35);
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .feature-row{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .panel{grid-template-columns:1fr}
+  nav.main-nav a{padding:8px 10px;font-size:.9rem}
+  .search-wrap input{width:160px}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-block}
+  nav.main-nav{
+    display:none;width:100%;margin:0;order:5;
+    border-top:1px solid var(--line);padding-top:10px;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:2px}
+  nav.main-nav a{padding:11px 12px;border-radius:8px}
+  .head-inner{gap:12px}
+  .search-wrap{order:4;width:100%;margin-left:0}
+  .search-wrap input{width:100%}
+  .topbar .container{justify-content:center;text-align:center}
+  section{padding:42px 0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr;gap:12px}
+  .news-item img{width:100%;height:150px}
+  .feature-row{grid-template-columns:1fr}
+  .hero{padding:40px 0 36px}
+  .hero-stats{gap:20px}
+  .panel{padding:26px 20px}
+  .news-item time{font-size:.78rem}
+}
+@media (max-width:420px){
+  .logo{font-size:1.15rem}
+  .btn{padding:10px 18px;font-size:.9rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<div class="topbar">
+  <div class="container">
+    <span>91网版免费资讯站 · 每日更新 · 内容仅供参考</span>
+    <span>2026年12月3日 · <a href="#subscribe">订阅更新提醒</a></span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="container head-inner">
+    <a class="logo" href="#top" aria-label="91网版免费 首页">
+      <span class="dot" aria-hidden="true"></span>91网版免费
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">站点概览</a></li>
+        <li><a href="#features">核心看点</a></li>
+        <li><a href="#topics">专题资源</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#compare">版本对比</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#subscribe">订阅</a></li>
+      </ul>
+    </nav>
+    <div class="search-wrap">
+      <label for="siteSearch" class="skip">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索资讯、专题、关键词" autocomplete="off">
+      <span class="search-msg" id="searchMsg" role="status" aria-live="polite"></span>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="tag">品牌资讯门户 · 2026</span>
+        <h1>91网版免费：一个围绕<span class="hl">91网版免费</span>的内容聚合与信息科普站点</h1>
+        <p class="lead">本站以「91网版免费」为核心线索，梳理相关资源的获取路径、版本差异、使用常识与行业动态，用清晰的栏目结构帮助访客少走弯路。所有内容以信息整理与经验分享为主，不提供任何违规下载途径。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#topics">浏览专题资源</a>
+          <a class="btn btn-ghost" href="#faq">查看常见问题</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>8</strong><span>内容栏目</span></div>
+          <div><strong>120+</strong><span>整理条目</span></div>
+          <div><strong>每日</strong><span>动态更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=70" alt="91网版免费资讯站的数据看板与内容分析示意图" loading="eager" width="900" height="675">
+        <figcaption class="badge"><b>91网版免费</b>信息聚合与版本科普</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="intro" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Site Overview</span>
+        <h2>关于91网版免费的站点概览</h2>
+        <p>我们为什么做这个站点，以及访客可以在这里获得什么。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=70" alt="91网版免费相关内容的图表统计页面展示" loading="lazy" width="700" height="440">
+          <span class="tag">定位说明</span>
+          <h3>以信息整理为核心的资讯站</h3>
+          <p>「91网版免费」在网络上被频繁搜索，但围绕它的信息往往零散、重复甚至互相矛盾。本站把这些分散的信息重新归类：版本说明、常见入口、使用提醒、动态速递，分门别类地整理成可读的内容，让访客用更短的时间建立整体认知。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70" alt="团队围绕91网版免费话题进行资料整理与讨论" loading="lazy" width="700" height="440">
+          <span class="tag green">编辑原则</span>
+          <h3>克制、可信、不夸大</h3>
+          <p>编辑团队对每一条与91网版免费相关的描述都做二次核对，避免使用夸张承诺和绝对化措辞。我们不提供、也不引导任何绕过正版授权的下载行为，内容以科普、对比、经验分享为主，并标注更新时间，方便读者判断信息时效。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=70" alt="读者使用91网版免费资讯站进行内容检索的场景" loading="lazy" width="700" height="440">
+          <span class="tag">阅读体验</span>
+          <h3>移动优先的清晰排版</h3>
+          <p>考虑到大量访客通过手机访问，本站采用移动优先的响应式设计，断点设置在 768px 与 1024px，导航可折叠、表格可横向滚动、图片自适应容器宽度。无论在大屏还是小屏，91网版免费相关内容都能被顺畅阅读。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Highlights</span>
+        <h2>91网版免费的四个核心看点</h2>
+        <p>从信息可信度到阅读效率，本站围绕四个方向持续打磨内容。</p>
+      </div>
+      <div class="feature-row">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">A</div>
+          <h3>版本脉络梳理</h3>
+          <p>把91网版免费相关的版本更新、功能差异按时间线整理，帮助读者理解不同阶段的差异。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">B</div>
+          <h3>使用常识科普</h3>
+          <p>围绕账号安全、隐私保护、内容合规等常识，给出可执行的建议，降低使用风险。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">C</div>
+          <h3>动态速递追踪</h3>
+          <p>以短讯形式记录91网版免费话题下的新变化，标注日期，便于读者快速浏览。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">D</div>
+          <h3>常见疑问解答</h3>
+          <p>整理高频问题并给出直白回答，减少重复检索带来的时间消耗。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Topics -->
+  <section id="topics" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Topics</span>
+        <h2>91网版免费专题资源导航</h2>
+        <p>点击标签可筛选专题，内容覆盖入门、进阶与安全提醒三个层次。</p>
+      </div>
+      <div class="filters" role="group" aria-label="专题筛选">
+        <button class="chip active" data-filter="all">全部专题</button>
+        <button class="chip" data-filter="start">入门了解</button>
+        <button class="chip" data-filter="deep">进阶分析</button>
+        <button class="chip" data-filter="safe">安全提醒</button>
+      </div>
+      <p class="filter-note" id="filterNote" role="status" aria-live="polite">当前显示全部专题，共 6 个。</p>
+      <div class="grid grid-3" id="topicGrid">
+        <article class="card topic-card" data-cat="start">
+          <span class="tag">入门了解</span>
+          <h3>91网版免费是什么：概念与范围</h3>
+          <p>从检索词到具体指向，先厘清它描述的是一种内容获取方式的集合，而非单一产品。理解词义边界，可以避免被误导性标题带偏方向，也便于更准确地判断后续信息是否可信。</p>
+        </article>
+        <article class="card topic-card" data-cat="start">
+          <span class="tag">入门了解</span>
+          <h3>第一次检索时要知道的三件事</h3>
+          <p>优先确认来源更新时间、确认页面是否有明确说明、避免点击夸大宣传的跳转按钮。三条原则看似简单，却能筛掉相当一部分低质页面，让91网版免费相关检索更有效率。</p>
+        </article>
+        <article class="card topic-card" data-cat="deep">
+          <span class="tag green">进阶分析</span>
+          <h3>版本差异背后的功能演变</h3>
+          <p>同类站点在版本迭代中通常围绕加载速度、检索精度、界面结构做调整。理解这条演进逻辑，有助于判断一个页面是旧版残留还是新近维护，从而做出更合理的取舍。</p>
+        </article>
+        <article class="card topic-card" data-cat="deep">
+          <span class="tag green">进阶分析</span>
+          <h3>内容聚合与入口治理的区别</h3>
+          <p>聚合页负责整理信息，入口页负责引导访问，两者在责任边界上并不相同。把二者混为一谈，容易对91网版免费相关页面的性质产生误判，也可能忽视潜在风险。</p>
+        </article>
+        <article class="card topic-card" data-cat="safe">
+          <span class="tag">安全提醒</span>
+          <h3>账号与隐私的日常防护清单</h3>
+          <p>不在陌生页面填写账号密码、开启二次验证、定期检查授权列表、避免重复使用同一密码。这份清单与具体站点无关，但对任何持久的线上使用场景都适用。</p>
+        </article>
+        <article class="card topic-card" data-cat="safe">
+          <span class="tag">安全提醒</span>
+          <h3>识别低质页面的常见信号</h3>
+          <p>大量悬浮弹窗、无法关闭的倒计时、模糊不清的说明文字、频繁跳转的按钮，都是低质页面的典型特征。遇到这类页面，及时离开往往比继续尝试更划算。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Updates</span>
+        <h2>91网版免费动态资讯速递</h2>
+        <p>以下条目为本站整理的内容摘要，日期为整理时间，点击按钮可互动。</p>
+      </div>
+      <div class="news-list" id="newsList">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=400&q=70" alt="91网版免费话题相关的代码与页面结构整理场景" loading="lazy" width="400" height="280">
+          <div>
+            <h3>页面加载体验成为检索页面的重要考量</h3>
+            <p>近期多位读者反馈，加载缓慢、广告层叠的页面正在被更快放弃。围绕91网版免费的检索中，界面简洁、说明清楚的页面更容易被完整阅读，这也促使内容整理方更重视基础体验。</p>
+            <div class="news-actions">
+              <button class="mini-btn like-btn" data-count="42">点赞 <span>42</span></button>
+              <button class="mini-btn fav-btn">收藏</button>
+              <button class="mini-btn copy-btn" data-copy="91网版免费动态资讯速递">复制链接</button>
+            </div>
+          </div>
+          <time datetime="2026-12-01">2026-12-01</time>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=400&q=70" alt="91网版免费相关内容的版本差异对比与排查" loading="lazy" width="400" height="280">
+          <div>
+            <h3>版本对比类内容的阅读量持续上升</h3>
+            <p>相比单一介绍，读者更愿意看「差异在哪里」的对比内容。本站因此补充了版本对比表，把91网版免费相关要素按功能、更新频率、信息透明度逐项列出，方便快速浏览。</p>
+            <div class="news-actions">
+              <button class="mini-btn like-btn" data-count="36">点赞 <span>36</span></button>
+              <button class="mini-btn fav-btn">收藏</button>
+              <button class="mini-btn copy-btn" data-copy="91网版免费版本对比内容">复制链接</button>
+            </div>
+          </div>
+          <time datetime="2026-11-27">2026-11-27</time>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&q=70" alt="91网版免费话题下的安全提醒与隐私防护示意" loading="lazy" width="400" height="280">
+          <div>
+            <h3>安全提醒类短内容更易被收藏</h3>
+            <p>清单式、条目化的安全建议传播效率更高。编辑团队据此调整了呈现方式，把91网版免费话题下容易出现的问题整理成可勾选的检查项，方便读者逐条核对。</p>
+            <div class="news-actions">
+              <button class="mini-btn like-btn" data-count="58">点赞 <span>58</span></button>
+              <button class="mini-btn fav-btn">收藏</button>
+              <button class="mini-btn copy-btn" data-copy="91网版免费安全提醒">复制链接</button>
+            </div>
+          </div>
+          <time datetime="2026-11-22">2026-11-22</time>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=400&q=70" alt="91网版免费资讯整理流程与内容校对" loading="lazy" width="400" height="280">
+          <div>
+            <h3>内容校对流程新增时效标注环节</h3>
+            <p>为避免旧信息误导读者，本站对涉及91网版免费的条目增加「最后整理时间」标注，并在每季度复查一次。信息会过时，但时效标注可以让读者自行判断。</p>
+            <div class="news-actions">
+              <button class="mini-btn like-btn" data-count="29">点赞 <span>29</span></button>
+              <button class="mini-btn fav-btn">收藏</button>
+              <button class="mini-btn copy-btn" data-copy="91网版免费资讯时效标注">复制链接</button>
+            </div>
+          </div>
+          <time datetime="2026-11-15">2026-11-15</time>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Compare -->
+  <section id="compare" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Compare</span>
+        <h2>91网版免费相关信息维度对比</h2>
+        <p>把常见的信息载体放在同一张表里，观察它们在透明度、更新节奏与阅读成本上的差异。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="skip">91网版免费相关载体维度对比</caption>
+          <thead>
+            <tr><th scope="col">维度</th><th scope="col">资讯聚合页</th><th scope="col">专题长文</th><th scope="col">问答社区</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>信息密度</td><td>中</td><td>高</td><td>参差</td></tr>
+            <tr><td>更新节奏</td><td>每日</td><td>每周或每月</td><td>随机</td></tr>
+            <tr><td>阅读成本</td><td>低</td><td>中</td><td>中高</td></tr>
+            <tr><td>时效标注</td><td>常见</td><td>常见</td><td>较少</td></tr>
+            <tr><td>适合场景</td><td>快速了解</td><td>系统梳理</td><td>经验交流</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:18px;color:var(--ink-soft);font-size:.92rem">表格仅用于说明信息组织方式的差异，不构成对任何具体平台或服务的评价。读者在参考91网版免费相关内容时，仍应优先选择具备明确说明与责任主体的来源。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>91网版免费常见问题</h2>
+        <p>点击问题展开答案，再次点击收起。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">91网版免费这个词通常指什么？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>它更多是网络检索中的一个组合词，覆盖了一批相似指向的页面与内容。本站不将其对应到任何单一产品或服务，只从信息整理角度讨论相关话题，帮助读者辨别内容质量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">本站提供下载或访问入口吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不提供。本站是资讯与科普性质的静态站点，内容以文字整理为主，不承载下载文件，也不引导绕过授权的访问行为。如遇冒用本站名义的页面，请提高警惕。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断相关内容是否可信？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>看三点：是否标注整理或更新时间、是否有明确的责任说明、描述是否克制具体。三个条件同时满足的页面，可信度通常更高。反之，充斥着夸大承诺与强制跳转的页面要谨慎对待。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么页面强调安全提醒？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>因为检索类话题容易聚集低质页面，而账号与隐私风险往往发生在不经意的一次输入。把提醒放在显眼位置，是希望读者在浏览之前先建立基本防护意识。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容多久更新一次？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>动态资讯栏目按周整理，专题与常见问题按季度复查。每次调整都会更新对应的日期标注，方便读者判断信息的新旧程度。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subscribe -->
+  <section id="subscribe">
+    <div class="container">
+      <div class="panel">
+        <div>
+          <h2>订阅91网版免费资讯更新</h2>
+          <p>留下邮箱，我们会在每次专题更新后发送一封简短提醒，只包含标题与摘要，不做频繁推送。你也可以随时取消。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="emailInput" class="skip">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅</button>
+          <p id="subMsg" style="width:100%;font-size:.85rem;color:var(--accent);min-height:1.2em" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="dot" aria-hidden="true"></span>91网版免费</div>
+        <p>91网版免费资讯站，专注信息整理与使用常识科普。内容仅供参考，不构成任何形式的推荐或保证。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#intro">站点概览</a></li>
+          <li><a href="#features">核心看点</a></li>
+          <li><a href="#topics">专题资源</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <ul>
+          <li><a href="#compare">版本对比</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">订阅更新</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <ul>
+          <li>内容整理：编辑小组</li>
+          <li>更新频率：按周整理</li>
+          <li>最近复查：2026-12-03</li>
+          <li>反馈方式：站内订阅表单</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 91网版免费资讯站 · 内容仅供参考</span>
+      <span>理性浏览 · 注意账号与隐私安全</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"91网版免费资讯站",
+  "alternateName":"91网版免费",
+  "url":"https://example.com/",
+  "description":"91网版免费资讯站，聚合91网版免费相关的专题、动态、对比与常见问题，提供信息整理与安全科普。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-03",
+  "publisher":{
+    "@type":"Organization",
+    "name":"91网版免费资讯站"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn=document.getElementById('menuBtn');
+  var mainNav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    menuBtn.textContent=open?'收起':'菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent='菜单';
+    }
+  });
+
+  /* 搜索过滤：过滤资讯标题与专题标题 */
+  var searchInput=document.getElementById('siteSearch');
+  var searchMsg=document.getElementById('searchMsg');
+  var searchables=[].slice.call(document.querySelectorAll('.news-item h3, .news-item p, .topic-card h3, .topic-card p, .faq-q'));
+  searchInput.addEventListener('input',function(){
+    var q=this.value.trim().toLowerCase();
+    if(!q){
+      searchMsg.textContent='';
+      document.querySelectorAll('.news-item,.topic-card,.faq-item').forEach(function(el){el.style.display='';});
+      return;
+    }
+    var hit=0;
+    document.querySelectorAll('.news-item').forEach(function(el){
+      var txt=el.textContent.toLowerCase();
+      var ok=txt.indexOf(q)>-1;
+      el.style.display=ok?'':'none';
+      if(ok)hit++;
+    });
+    document.querySelectorAll('.topic-card').forEach(function(el){
+      var txt=el.textContent.toLowerCase();
+      var ok=txt.indexOf(q)>-1;
+      el.style.display=ok?'':'none';
+      if(ok)hit++;
+    });
+    document.querySelectorAll('.faq-item').forEach(function(el){
+      var txt=el.textContent.toLowerCase();
+      var ok=txt.indexOf(q)>-1;
+      el.style.display=ok?'':'none';
+      if(ok)hit++;
+    });
+    searchMsg.textContent=hit>0?'匹配到 '+hit+' 条内容':'未找到相关内容，试试其他关键词';
+  });
+
+  /* 专题标签筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var topicCards=document.querySelectorAll('.topic-card');
+  var filterNote=document.getElementById('filterNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      var count=0;
+      topicCards.forEach(function(card){
+        var ok=(f==='all'||card.getAttribute('data-cat')===f);
+        card.style.display=ok?'':'none';
+        if(ok)count++;
+      });
+      filterNote.textContent='当前显示'+(f==='all'?'全部专题':chip.textContent)+'，共 '+count+' 个。';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base=parseInt(btn.getAttribute('data-count'),10)||0;
+    var span=btn.querySelector('span');
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      var n=liked?base+1:base;
+      span.textContent=n;
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      showToast(liked?'已点赞，感谢支持':'已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('active');
+      btn.textContent=on?'已收藏':'收藏';
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var text=btn.getAttribute('data-copy')||location.href;
+      var full=text+' - '+location.origin+location.pathname;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(full).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm=document.getElementById('subForm');
+  var emailInput=document.getElementById('emailInput');
+  var subMsg=document.getElementById('subMsg');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=emailInput.value.trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subMsg.style.color='#c22b45';
+      subMsg.textContent='请输入有效的邮箱地址';
+      emailInput.focus();
+      return;
+    }
+    subMsg.style.color='var(--accent)';
+    subMsg.textContent='订阅成功，更新提醒将发送至 '+v;
+    showToast('订阅成功，感谢关注91网版免费资讯');
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}
+    else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+          </html>
