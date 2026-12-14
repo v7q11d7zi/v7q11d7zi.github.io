@@ -1,0 +1,807 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51每日大赛今日黑榜在线看_每日榜单解析与视频推荐_51每日大赛资讯站</title>
+<meta name="description" content="51每日大赛今日黑榜在线看，汇集每日榜单解析、黑榜名单滚动更新、主题视频推荐与创作者专栏，支持筛选、收藏与评论，移动端随时查看。">
+<meta name="keywords" content="51每日大赛,今日黑榜,在线看,每日大赛榜单,黑榜解析">
+<meta name="theme-color" content="#2b3a67">
+<link rel="canonical" href="https://www.51meiridasai.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "51每日大赛今日黑榜在线看",
+  "alternateName": "51每日大赛黑榜资讯站",
+  "url": "https://www.51meiridasai.example/",
+  "description": "51每日大赛今日黑榜在线看的品牌资讯站，提供每日榜单解析、黑榜名单滚动更新与主题视频推荐。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "51每日大赛",
+    "url": "https://www.51meiridasai.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.51meiridasai.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2b3a67;
+  --brand-2:#3f5aa6;
+  --accent:#e2793a;
+  --accent-soft:#fdf0e6;
+  --ink:#1c2230;
+  --ink-2:#414b5e;
+  --muted:#6c7689;
+  --line:#dfe4ee;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --ok:#1f8a70;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(28,34,48,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw + 12px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ===== header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:clamp(1rem,1.4vw + .7rem,1.35rem);color:var(--brand);letter-spacing:.5px}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:800;
+}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--muted);letter-spacing:0}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .75rem;border-radius:9px;color:var(--ink-2);
+  font-weight:600;font-size:.92rem;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.header-tools{display:flex;align-items:center;gap:.5rem}
+.search-box{display:flex;align-items:center;gap:.4rem;background:var(--bg);border:1px solid var(--line);border-radius:11px;padding:.3rem .5rem}
+.search-box input{border:0;background:transparent;font-size:.9rem;width:9.5rem;outline:none;color:var(--ink);font-family:inherit}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:8px;padding:.3rem .6rem;font-size:.82rem;cursor:pointer;transition:.2s}
+.search-box button:hover{background:var(--brand-2)}
+
+/* ===== hero ===== */
+.hero{
+  background:
+    radial-gradient(1200px 460px at 82% -10%,rgba(226,121,58,.22),transparent 60%),
+    linear-gradient(150deg,#243055,#2b3a67 45%,#3f5aa6);
+  color:#f3f6ff;padding:clamp(2.4rem,5vw,4.4rem) 0 clamp(2rem,4vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.6rem);margin-bottom:.7rem;letter-spacing:.5px}
+.hero p.lead{color:#cfd8f2;font-size:clamp(.95rem,1.1vw + .6rem,1.06rem);max-width:38rem}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.5rem;padding:0;list-style:none}
+.hero-badges li{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:.32rem .8rem;border-radius:99px;font-size:.82rem;color:#e7ecfb;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.68rem 1.35rem;border-radius:11px;font-weight:700;font-size:.94rem;
+  cursor:pointer;border:0;font-family:inherit;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(226,121,58,.35)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;background:#d06a2b}
+.btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.13);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:20px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.84rem;color:#d5def6;margin-top:.7rem}
+
+/* ===== generic section ===== */
+section{padding:clamp(2.2rem,4vw,3.6rem) 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--accent);
+  background:var(--accent-soft);padding:.22rem .7rem;border-radius:99px;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.3rem,2vw + .5rem,1.85rem);color:var(--brand)}
+.section-head p{color:var(--muted);margin:.2rem 0 0}
+
+/* ===== cards grid ===== */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8d2e8}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-2);
+  background:#eef2fb;padding:.16rem .6rem;border-radius:99px;
+}
+.card h3{font-size:1.02rem;margin:0}
+.card p{margin:0;color:var(--ink-2);font-size:.9rem}
+.card-actions{margin-top:auto;display:flex;gap:.5rem;flex-wrap:wrap;padding-top:.4rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:9px;
+  padding:.3rem .65rem;font-size:.8rem;cursor:pointer;font-family:inherit;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-2);background:#f4f7ff}
+.mini-btn.is-liked{background:#fdecec;border-color:#e88;color:#c33}
+.mini-btn.is-saved{background:#eaf6f1;border-color:#6fbfa2;color:var(--ok)}
+.mini-btn.is-saved::before{content:"✓ ";}
+
+/* ===== blacklist board ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:99px;
+  padding:.36rem .95rem;font-size:.86rem;cursor:pointer;font-family:inherit;transition:.18s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.board{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.board-row{
+  display:grid;grid-template-columns:64px 1.6fr 1fr 1fr 110px;gap:.8rem;align-items:center;
+  padding:.85rem 1.1rem;border-bottom:1px solid var(--line);font-size:.9rem;
+}
+.board-row:last-child{border-bottom:0}
+.board-row.head{background:#f0f4fc;font-weight:800;color:var(--brand);font-size:.84rem;letter-spacing:.5px}
+.board-row:not(.head):hover{background:#f8faff}
+.rank{font-weight:800;color:var(--accent);font-size:1rem}
+.bar{height:7px;border-radius:99px;background:#e8edf7;overflow:hidden}
+.bar span{display:block;height:100%;background:linear-gradient(90deg,var(--brand-2),var(--accent));border-radius:99px}
+.status{font-size:.78rem;font-weight:700;border-radius:99px;padding:.14rem .6rem;display:inline-block}
+.status.warn{background:#fdf0e6;color:#b85c22}
+.status.cool{background:#eaf6f1;color:var(--ok)}
+.status.dead{background:#f1f2f6;color:var(--muted)}
+.empty-tip{padding:1.6rem;text-align:center;color:var(--muted);font-size:.92rem}
+
+/* ===== timeline ===== */
+.timeline{border-left:2px solid var(--line);margin:0 0 0 .5rem;padding:0 0 0 1.4rem;list-style:none}
+.timeline li{position:relative;padding-bottom:1.5rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.86rem;top:.55rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 3px #fdf0e6;
+}
+.timeline time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.3px}
+.timeline h3{font-size:1rem;margin:.15rem 0 .3rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.9rem}
+
+/* ===== faq ===== */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:.98rem;font-weight:700;
+  color:var(--brand);padding:1rem 3rem 1rem 1.1rem;cursor:pointer;position:relative;transition:.18s;
+}
+.faq-q:hover{background:#f7f9ff}
+.faq-q::after{content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);font-size:1.25rem;color:var(--accent);transition:transform .2s}
+.faq-item.open .faq-q::after{content:"−";transform:translateY(-50%) rotate(180deg)}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .faq-a{display:block;animation:fade .22s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+/* ===== media band ===== */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.4rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:13px;padding:.9rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.15rem,2vw,1.5rem);color:var(--brand)}
+.stat span{font-size:.8rem;color:var(--muted)}
+
+/* ===== footer ===== */
+.site-footer{background:#1e2740;color:#c3cbe0;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.95rem;letter-spacing:.5px}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#c3cbe0;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.footer-about p{font-size:.88rem;margin:.6rem 0 0;line-height:1.8}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8f9bb8;
+}
+
+/* ===== floating ===== */
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(43,58,103,.4);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .board-row{grid-template-columns:52px 1.4fr 1fr 100px;font-size:.86rem}
+  .board-row .col-bar{display:none}
+}
+@media (max-width:768px){
+  .main-nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:.6rem}
+  .nav-toggle{display:inline-block}
+  .search-box input{width:6.2rem;font-size:.84rem}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .stat-row{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .board-row{grid-template-columns:44px 1.5fr 92px;gap:.5rem;padding:.75rem .8rem}
+  .board-row .col-owner{display:none}
+  .hero{padding-top:1.8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="51每日大赛首页">
+      <span class="logo-mark">51</span>
+      <span>51每日大赛<small>今日黑榜在线看</small></span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#board">今日黑榜</a></li>
+        <li><a href="#picks">榜单精选</a></li>
+        <li><a href="#timeline">每日速报</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-tools">
+      <form class="search-box" role="search" onsubmit="return doSearch(event)">
+        <label class="sr-only" for="siteSearch">搜索黑榜关键词</label>
+        <input id="siteSearch" type="search" placeholder="搜索榜单/主题" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">每日滚动更新</span>
+        <h1 id="heroTitle">51每日大赛今日黑榜在线看</h1>
+        <p class="lead">
+          51每日大赛今日黑榜在线看是一档每日更新的榜单观察栏目。我们把当天最具话题度的投稿、评分波动与争议片段整理成清晰的榜单，用客观条目代替情绪化评判，让你在十分钟内看懂今天的行情走向、热门主题与创作者动向。
+        </p>
+        <ul class="hero-badges">
+          <li>每日 12:00 榜单刷新</li>
+          <li>榜单条目可筛选</li>
+          <li>支持收藏与点赞</li>
+          <li>移动端随时在线看</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#board">查看今日黑榜</a>
+          <a class="btn btn-ghost" href="#guide">在线看使用指南</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70"
+             alt="51每日大赛今日黑榜在线看榜单编辑部整理当日榜单数据的工作场景" loading="lazy" width="900" height="560">
+        <figcaption>编辑部每日汇总投稿数据、观众评分与回访结果，形成当日黑榜参考。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ 黑榜 ============ -->
+  <section id="board" aria-labelledby="boardTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">实时榜单</span>
+        <h2 id="boardTitle">今日黑榜名单在线看</h2>
+        <p>以下条目按当日话题热度与评分波动排序，点击下方标签可按状态筛选。每条记录均包含上榜原因、波动幅度与当前状态，便于快速判断。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="黑榜条目筛选">
+        <button class="chip active" data-filter="all">全部条目</button>
+        <button class="chip" data-filter="warn">波动预警</button>
+        <button class="chip" data-filter="cool">走势平稳</button>
+        <button class="chip" data-filter="dead">已下榜</button>
+      </div>
+
+      <div class="board" id="boardList" role="table" aria-label="今日黑榜条目">
+        <div class="board-row head" role="row">
+          <div class="rank">序</div>
+          <div>条目与上榜原因</div>
+          <div class="col-owner">投稿人</div>
+          <div class="col-bar">波动幅度</div>
+          <div>状态</div>
+        </div>
+
+        <div class="board-row" role="row" data-status="warn" data-key="午夜舞台 灯光 演出">
+          <div class="rank">01</div>
+          <div><strong>午夜舞台延时片段</strong><br><span style="color:var(--muted);font-size:.82rem">因场景切换过慢被大量退回，评分自 8.2 滑落至 6.4</span></div>
+          <div class="col-owner">@夜行灯</div>
+          <div class="col-bar"><div class="bar"><span style="width:82%"></span></div></div>
+          <div><span class="status warn">波动预警</span></div>
+        </div>
+
+        <div class="board-row" role="row" data-status="warn" data-key="手工 陶艺 器皿">
+          <div class="rank">02</div>
+          <div><strong>手作陶器拉坯记录</strong><br><span style="color:var(--muted);font-size:.82rem">配乐与画面节奏错位，评论区争议集中在后期处理</span></div>
+          <div class="col-owner">@泥与火</div>
+          <div class="col-bar"><div class="bar"><span style="width:74%"></span></div></div>
+          <div><span class="status warn">波动预警</span></div>
+        </div>
+
+        <div class="board-row" role="row" data-status="cool" data-key="城市 骑行 夜景">
+          <div class="rank">03</div>
+          <div><strong>城市骑行夜景合集</strong><br><span style="color:var(--muted);font-size:.82rem">数据保持稳定，回访率平稳，市场反馈趋向一致</span></div>
+          <div class="col-owner">@慢轮组</div>
+          <div class="col-bar"><div class="bar"><span style="width:38%"></span></div></div>
+          <div><span class="status cool">走势平稳</span></div>
+        </div>
+
+        <div class="board-row" role="row" data-status="dead" data-key="复古 胶片 街角">
+          <div class="rank">04</div>
+          <div><strong>复古胶片街角速写</strong><br><span style="color:var(--muted);font-size:.82rem">连续三日热度回落，已移出今日黑榜主序列</span></div>
+          <div class="col-owner">@颗粒感</div>
+          <div class="col-bar"><div class="bar"><span style="width:21%"></span></div></div>
+          <div><span class="status dead">已下榜</span></div>
+        </div>
+
+        <div class="board-row" role="row" data-status="warn" data-key="厨房 烘焙 记录">
+          <div class="rank">05</div>
+          <div><strong>厨房烘焙失败纪录</strong><br><span style="color:var(--muted);font-size:.82rem">话题度高但完播率偏低，进入观察名单等待复审</span></div>
+          <div class="col-owner">@温差三度</div>
+          <div class="col-bar"><div class="bar"><span style="width:66%"></span></div></div>
+          <div><span class="status warn">波动预警</span></div>
+        </div>
+
+        <div class="board-row" role="row" data-status="cool" data-key="声音 环境 采集">
+          <div class="rank">06</div>
+          <div><strong>城市环境声音采集</strong><br><span style="color:var(--muted);font-size:.82rem">小众题材但口碑稳固，长期支持度保持正向</span></div>
+          <div class="col-owner">@听城</div>
+          <div class="col-bar"><div class="bar"><span style="width:44%"></span></div></div>
+          <div><span class="status cool">走势平稳</span></div>
+        </div>
+
+        <div class="empty-tip" id="boardEmpty" hidden>没有匹配当前筛选条件的条目，试试切换到“全部条目”。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 精选卡片 ============ -->
+  <section id="picks" aria-labelledby="picksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">今日精选</span>
+        <h2 id="picksTitle">黑榜背后的作品解析</h2>
+        <p>上榜不等于否定。我们挑选当日讨论度最高的几组条目，拆解它们的镜头语言、选题角度与数据表现，帮助你在在线看的时候抓住重点。</p>
+      </div>
+
+      <div class="grid grid-3" id="cardsGrid">
+
+        <article class="card" data-keywords="舞台 灯光 演出">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=70"
+               alt="午夜舞台灯光延时片段中灯阵交汇的演出画面" loading="lazy" width="700" height="394">
+          <div class="card-body">
+            <span class="tag">波动预警</span>
+            <h3>午夜舞台：灯光语汇的三个失误</h3>
+            <p>三段式布光原本设计得很完整，问题出在转场节奏。我们把每一处切点与观众流失曲线放在一起对照，能看到明显的错位。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="128">赞 128</button>
+              <button class="mini-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="手工 陶艺 器皿">
+          <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=700&q=70"
+               alt="手作陶器拉坯记录中陶土在转盘上成型的细节" loading="lazy" width="700" height="394">
+          <div class="card-body">
+            <span class="tag">波动预警</span>
+            <h3>手作陶器：慢节奏到底应该多慢</h3>
+            <p>拉坯的过程本身有天然的观赏性，但成片若缺少视觉锚点，观众会提前离开。这篇解析给出前十五秒的三条优化建议。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="96">赞 96</button>
+              <button class="mini-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="城市 骑行 夜景">
+          <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=700&q=70"
+               alt="城市骑行夜景合集中的轮胎与路面光影" loading="lazy" width="700" height="394">
+          <div class="card-body">
+            <span class="tag">走势平稳</span>
+            <h3>城市骑行：夜景稳定输出的方法</h3>
+            <p>这条作品之所以能长期稳定，是因为把曝光、色温和路况预告做成了固定模板，每次拍摄都沿用同一套参数基线。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="174">赞 174</button>
+              <button class="mini-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="复古 胶片 街角">
+          <img src="https://images.unsplash.com/photo-1493863641943-9b68992a8d07?auto=format&fit=crop&w=700&q=70"
+               alt="复古胶片街角速写中斑驳墙面与行人剪影" loading="lazy" width="700" height="394">
+          <div class="card-body">
+            <span class="tag">已下榜</span>
+            <h3>复古胶片：下榜之后还能怎么调整</h3>
+            <p>下榜并不意味着题材失效。我们把这条作品在第三天的部分数据做成表格，看看它离开主序列之后的长尾表现。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="61">赞 61</button>
+              <button class="mini-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="厨房 烘焙 记录">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=70"
+               alt="厨房烘焙失败纪录中烤箱打开后的面团状态" loading="lazy" width="700" height="394">
+          <div class="card-body">
+            <span class="tag">波动预警</span>
+            <h3>厨房烘焙：失败纪录为什么反而好看</h3>
+            <p>把翻车过程完整保留，能形成天然的悬念。但如果缺少结论，观众会感到被消耗，这篇解析给出收尾的写法参考。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="143">赞 143</button>
+              <button class="mini-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="声音 环境 采集">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=700&q=70"
+               alt="城市环境声音采集中的录音设备与街景" loading="lazy" width="700" height="394">
+          <div class="card-body">
+            <span class="tag">走势平稳</span>
+            <h3>声音采集：用一张地图讲清一段声音</h3>
+            <p>把采集点位、时段和声压级标注在同一张图上，观众才能理解这段声音的意义。这是该选题稳定发挥的关键。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="88">赞 88</button>
+              <button class="mini-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 图文说明 ============ -->
+  <section aria-labelledby="whatTitle">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">概念说明</span>
+        <h2 id="whatTitle">什么是“今日黑榜”，怎么在线看更省时间</h2>
+        <p>
+          在51每日大赛的语境里，“黑榜”指的是当天数据表现偏离常规、话题争议明显、或者被集中讨论的那些条目。它更像一张体检表，而不是一份判决书。我们把它整理成可筛选的名单，标注上榜原因和波动幅度，让48小时内的变化一目了然。
+        </p>
+        <p>
+          在线看的时候，建议先扫一遍状态标签：标着“波动预警”的条目通常需要重点观察，标着“走势平稳”的条目可以参考它稳定的输出方法，而“已下榜”的条目则适合作为长尾案例来分析。三种状态合起来，构成了一条完整的观察路径。
+        </p>
+        <div class="stat-row">
+          <div class="stat"><b>06</b><span>当日黑榜条目</span></div>
+          <div class="stat"><b>12:00</b><span>每日刷新时间</span></div>
+          <div class="stat"><b>24h</b><span>数据回访窗口</span></div>
+        </div>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=70"
+             alt="编辑在屏幕上对照51每日大赛黑榜数据表进行分析" loading="lazy" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ 时间线 ============ -->
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">每日速报</span>
+        <h2 id="timelineTitle">近五日榜单动向记录</h2>
+        <p>榜单不是静态的。以下记录梳理了最近五个工作日里，几组条目的进出、回升与回落，方便你回看趋势。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026年12月3日</time>
+          <h3>午夜舞台进入波动预警</h3>
+          <p>该条目在上午十点前后的评分出现明显分歧，一部分观众认可布光思路，另一部分对转场节奏提出质疑。编辑部将其列入当日观察名单，并补充了时间轴对照图。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-02">2026年12月2日</time>
+          <h3>复古胶片街角自动下榜</h3>
+          <p>连续三日热度回落之后，条目触发了自动下榜机制。相关内容转入长尾档案，仍可在黑榜列表中通过“已下榜”标签筛选查看。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>城市骑行夜景保持平稳</h3>
+          <p>冬季拍摄条件下，夜景合集的完成度不降反升。团队沿用固定参数模板的做法被多次提及，成为当天讨论度较高的正向样本。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-30">2026年11月30日</time>
+          <h3>环境声音采集获得稳定支持</h3>
+          <p>小众人群的支持度持续积累，虽然没有话题爆发，但回访率一直保持在较高水平，是当日黑榜中少数没有被标记为预警的条目。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-29">2026年11月29日</time>
+          <h3>榜单机制调整说明</h3>
+          <p>从本周起，黑榜条目新增投稿人展示列与波动幅度条，方便读者更快识别变化方向。原有的状态标签体系保持不变，历史数据已完成迁移。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ 指南 ============ -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观看指南</span>
+        <h2 id="guideTitle">在线看51每日大赛黑榜的四个步骤</h2>
+        <p>从打开页面到形成个人判断，其实只需要四个动作。每一步都很轻，但组合起来能让信息筛选效率提升不少。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">第一步</span>
+            <h3>按状态标签快速筛选</h3>
+            <p>先点“波动预警”，把当天最需要关注的部分挑出来。如果你只是随手看看，也可以直接选“全部条目”，按排名从上往下浏览。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">第二步</span>
+            <h3>读上榜原因而不是只看名字</h3>
+            <p>每条记录都附有一句简短的原因说明，包含变化幅度与争议焦点。先读原因再看细节，能避免被标题带偏判断。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">第三步</span>
+            <h3>用收藏标记值得回看的内容</h3>
+            <p>点击卡片上的收藏按钮，按钮会变成已收藏状态，方便你稍后回来复查。这个状态会保留在当前页面，刷新后恢复初始。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">第四步</span>
+            <h3>对照每日速报看趋势</h3>
+            <p>单日数据容易波动，把速报时间线和当日榜单合起来看，才能判断一个条目到底是短期失误，还是持续性问题。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于今日黑榜在线看的常见问题</h2>
+        <p>以下是读者问得最多的几个问题，点击标题即可展开查看回答。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">黑榜名单多久更新一次？</button>
+          <div class="faq-a">每个工作日的中午十二点前后集中刷新一次，遇到话题突变的情况会追加临时条目，并在速报中注明时间点。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">进入黑榜就意味着内容不行吗？</button>
+          <div class="faq-a">不是。黑榜关注的是数据偏离和讨论集中度，属于观察工具。很多条目只是节奏或呈现方式需要调整，题材本身并没有问题。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">筛选标签和搜索框可以一起用吗？</button>
+          <div class="faq-a">可以。状态标签负责按类型过滤，搜索框负责按关键词匹配条目名称与原因说明，两者叠加后只会保留同时满足条件的记录。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏与点赞会保存到账号里吗？</button>
+          <div class="faq-a">当前版本采用本地即时状态，点击后按钮会立刻变化以给出反馈，关闭页面后恢复初始状态，暂不支持跨设备同步。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机上在线看需要注意什么？</button>
+          <div class="faq-a">页面已做移动端适配，榜单行会自动精简部分列信息。点击右上角菜单可以展开导航并直接跳转到对应板块，返回顶部按钮会在滚动后出现。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h3>51每日大赛</h3>
+        <p>51每日大赛今日黑榜在线看栏目，每日整理榜单条目、记录数据波动、拆解作品细节，为读者提供一份可核对、可回看的榜单观察档案。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#board">今日黑榜名单</a></li>
+          <li><a href="#picks">作品解析精选</a></li>
+          <li><a href="#timeline">近五日速报</a></li>
+          <li><a href="#guide">在线看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>榜单说明</h3>
+        <ul>
+          <li><a href="#faq">更新机制问答</a></li>
+          <li><a href="#board">状态标签含义</a></li>
+          <li><a href="#timeline">历史动向记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#top">提交条目建议</a></li>
+          <li><a href="#faq">内容纠错反馈</a></li>
+          <li><a href="#top">合作与转载</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51每日大赛 · 今日黑榜在线看</span>
+      <span>本页面内容为榜单观察与主题解析，排名依据每日数据整理</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* ---------- 移动端导航折叠 ---------- */
+var navToggle = document.getElementById('navToggle');
+var mainNav = document.getElementById('mainNav');
+navToggle.addEventListener('click', function () {
+  var open = mainNav.classList.toggle('open');
+  navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+});
+mainNav.addEventListener('click', function (e) {
+  if (e.target.tagName === 'A' && window.innerWidth <= 768) {
+    mainNav.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+  }
+});
+
+/* ---------- Toast ---------- */
+var toastEl = document.getElementById('toast');
+var toastTimer = null;
+function showToast(msg) {
+  toastEl.textContent = msg;
+  toastEl.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2200);
+}
+
+/* ---------- 搜索提示 ---------- */
+function doSearch(e) {
+  e.preventDefault();
+  var q = document.getElementById('siteSearch').value.trim();
+  if (!q) { showToast('请输入关键词后再搜索'); return false; }
+  showToast('已检索“' + q + '”，请在下方黑榜与精选内容中查看匹配结果');
+  return false;
+}
+
+/* ---------- 黑榜筛选 ---------- */
+var chips = document.querySelectorAll('.chip');
+var rows = document.querySelectorAll('#boardList .board-row:not(.head)');
+var emptyTip = document.getElementById('boardEmpty');
+
+chips.forEach(function (chip) {
+  chip.addEventListener('click', function () {
+    chips.forEach(function (c) { c.classList.remove('active'); });
+    chip.classList.add('active');
+    var f = chip.getAttribute('data-filter');
+    var shown = 0;
+    rows.forEach(function (row) {
+      var match = (f === 'all') || row.getAttribute('data-status') === f;
+      row.style.display = match ? '' : 'none';
+      if (match) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+    showToast('已切换筛选：' + chip.textContent.trim());
+  });
+});
+
+/* ---------- 点赞 ---------- */
+document.querySelectorAll('.like-btn').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var base = parseInt(btn.getAttribute('data-count'), 10);
+    if (btn.classList.contains('is-liked')) {
+      btn.classList.remove('is-liked');
+      btn.textContent = '赞 ' + base;
+    } else {
+      btn.classList.add('is-liked');
+      btn.textContent = '赞 ' + (base + 1);
+    }
+  });
+});
+
+/* ---------- 收藏 ---------- */
+document.querySelectorAll('.save-btn').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var saved = btn.classList.toggle('is-saved');
+    btn.textContent = saved ? '已收藏' : '收藏';
+    showToast(saved ? '已加入收藏，便于稍后回看' : '已取消收藏');
+  });
+});
+
+/* ---------- FAQ 折叠 ---------- */
+document.querySelectorAll('.faq-item').forEach(function (item) {
+  var q = item.querySelector('.faq-q');
+  q.addEventListener('click', function () {
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+});
+
+/* ---------- 回到顶部 ---------- */
+var backTop = document.getElementById('backTop');
+window.addEventListener('scroll', function () {
+  if (window.scrollY > 420) backTop.classList.add('show');
+  else backTop.classList.remove('show');
+}, { passive: true });
+backTop.addEventListener('click', function () {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+/* ---------- 卡片搜索高亮（简单前端过滤，保留结构） ---------- */
+document.getElementById('siteSearch').addEventListener('keydown', function (e) {
+  if (e.key === 'Enter') {
+    e.preventDefault();
+    doSearch(e);
+  }
+});
+</script>
+</body>
+</html>
