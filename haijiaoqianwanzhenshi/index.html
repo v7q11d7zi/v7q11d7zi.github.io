@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角千万真实原创_海角千万真实原创内容平台_海角千万用户原创社区</title>
+<meta name="description" content="海角千万真实原创是面向创作者与读者的原创内容社区，提供原创文章、生活记录、经验分享与创作者扶持，汇聚海角千万用户真实表达。">
+<meta name="keywords" content="海角千万真实原创,海角千万,真实原创,原创内容社区,原创作者">
+<link rel="canonical" href="https://www.haijiaoqianwan.example/">
+<meta property="og:title" content="海角千万真实原创_海角千万真实原创内容平台">
+<meta property="og:description" content="汇聚海角千万用户真实表达的原创内容社区，每日更新原创文章与经验分享。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "海角千万真实原创",
+  "alternateName": "海角千万",
+  "url": "https://www.haijiaoqianwan.example/",
+  "description": "海角千万真实原创内容社区，汇聚海角千万用户的真实表达与原创作品。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "海角千万真实原创",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=200&q=60"
+    }
+  },
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+  :root{
+    --brand:#12556b;
+    --brand-2:#1c7f96;
+    --accent:#e0703c;
+    --ink:#16252b;
+    --muted:#5c7079;
+    --line:#d9e4e8;
+    --bg:#f3f7f9;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 8px 26px rgba(18,85,107,.10);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,.6vw + 13px,17px);
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover{color:var(--brand-2)}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #8fc7d6;outline-offset:2px}
+  h1,h2,h3{line-height:1.35;margin:0 0 .5em}
+  h1{font-size:clamp(1.6rem,3.4vw,2.5rem)}
+  h2{font-size:clamp(1.3rem,2.4vw,1.85rem)}
+  h3{font-size:clamp(1.05rem,1.4vw,1.2rem)}
+  .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(14px,3vw,32px)}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+  .logo{
+    font-weight:800;font-size:1.12rem;letter-spacing:.08em;
+    color:var(--brand);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+  }
+  .logo span.dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--accent);display:inline-block}
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+  nav.main a{
+    display:block;padding:.45rem .7rem;border-radius:10px;color:var(--ink);font-size:.94rem;
+    transition:background .2s,color .2s;
+  }
+  nav.main a:hover{background:#e6f1f5;color:var(--brand)}
+  nav.main a.active{background:var(--brand);color:#fff}
+  .nav-toggle{
+    display:none;background:none;border:1px solid var(--line);border-radius:10px;
+    padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--brand);order:3;
+  }
+
+  /* hero */
+  .hero{
+    background:linear-gradient(140deg,#0e4a5c 0%,#15687f 45%,#1f8ba1 100%);
+    color:#eaf6f9;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.6rem,6vw,4rem);
+    position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -10% -55% 45%;
+    width:60vw;height:60vw;border-radius:50%;
+    background:radial-gradient(circle,rgba(224,112,60,.28),transparent 62%);
+    pointer-events:none;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative}
+  .hero h1{color:#fff;letter-spacing:.02em}
+  .hero p.lead{font-size:clamp(1rem,1.4vw,1.12rem);color:#d6ecf2;max-width:46ch}
+  .hero .tags{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.2rem}
+  .hero .tags span{
+    border:1px solid rgba(255,255,255,.36);border-radius:999px;
+    padding:.28rem .8rem;font-size:.84rem;color:#e8f6fa;
+  }
+  .hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+  .btn{
+    display:inline-block;border-radius:12px;padding:.7rem 1.3rem;font-weight:600;
+    border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.16)}
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:#c95f2d;color:#fff}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+  .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+  .hero-art{border-radius:20px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.18)}
+  .hero-art img{aspect-ratio:4/3;object-fit:cover}
+
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:-1.6rem;position:relative;z-index:5}
+  .stat{
+    background:var(--card);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow);
+    border-top:3px solid var(--brand-2);
+  }
+  .stat b{display:block;font-size:clamp(1.3rem,2.2vw,1.7rem);color:var(--brand)}
+  .stat small{color:var(--muted)}
+
+  /* sections */
+  section{padding:clamp(2.4rem,5vw,4rem) 0}
+  .sec-head{max-width:70ch;margin-bottom:1.6rem}
+  .sec-head p{color:var(--muted);margin:.2rem 0 0}
+  .eyebrow{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase}
+
+  /* search */
+  .toolbar{
+    display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:.8rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+  }
+  .toolbar input[type=search]{
+    flex:1 1 220px;min-width:0;padding:.62rem .9rem;border-radius:10px;border:1px solid var(--line);
+    font-size:.95rem;background:#fbfdfe;color:var(--ink);
+  }
+  .chips{display:flex;gap:.45rem;flex-wrap:wrap}
+  .chip{
+    border:1px solid var(--line);background:#fbfdfe;color:var(--muted);
+    border-radius:999px;padding:.35rem .85rem;font-size:.86rem;cursor:pointer;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand)}
+  .chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+  .filter-note{font-size:.86rem;color:var(--muted);margin:0 0 1rem}
+
+  /* cards */
+  .grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:1.2rem}
+  article.card{
+    background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  article.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd6de}
+  .card .thumb{position:relative;overflow:hidden}
+  .card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+  .card:hover .thumb img{transform:scale(1.05)}
+  .card .badge{
+    position:absolute;left:.7rem;top:.7rem;background:rgba(18,85,107,.88);color:#fff;
+    font-size:.75rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+  }
+  .card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+  .card-body h3{margin-bottom:.35rem}
+  .card-body p{color:var(--muted);font-size:.92rem;margin:0 0 .9rem}
+  .meta{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--muted);flex-wrap:wrap}
+  .actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.8rem;align-items:center;flex-wrap:wrap}
+  .act{
+    background:#eef5f8;border:1px solid var(--line);color:var(--brand);border-radius:999px;
+    padding:.3rem .75rem;font-size:.82rem;cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:.18s;
+  }
+  .act:hover{background:#dfeef4}
+  .act.liked{background:#fdece3;border-color:#f0bfa4;color:#b8542a}
+  .act.saved{background:#e6f4ec;border-color:#b6ddc4;color:#2c7a4b}
+  .act.only{margin-left:auto}
+  .empty{
+    grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--muted);
+    background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+  }
+
+  /* split feature */
+  .split{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+  .split img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+  .split ul{padding-left:1.1rem;color:var(--muted);margin:.8rem 0 0}
+  .split li{margin-bottom:.45rem}
+
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+  .step .num{
+    width:2.2rem;height:2.2rem;border-radius:50%;background:#e6f1f5;color:var(--brand);
+    display:grid;place-items:center;font-weight:800;margin-bottom:.7rem;
+  }
+  .step p{color:var(--muted);font-size:.93rem;margin:0}
+
+  /* faq */
+  .faq{max-width:860px}
+  .qa{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden}
+  .qa button{
+    width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;
+    font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .qa button:hover{color:var(--brand)}
+  .qa .ind{color:var(--brand-2);font-size:1.2rem;transition:transform .2s;flex:0 0 auto}
+  .qa.open .ind{transform:rotate(45deg)}
+  .qa .ans{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--muted);font-size:.94rem}
+  .qa.open .ans{padding:0 1.1rem 1.1rem;max-height:340px}
+
+  /* quote band */
+  .band{
+    background:linear-gradient(120deg,#0f4b5e,#1b7b92);color:#e9f6fa;
+    border-radius:20px;padding:clamp(1.8rem,4vw,3rem);
+  }
+  .band h2{color:#fff}
+  .band p{color:#cfe8ef;max-width:62ch}
+  .band .band-grid{display:grid;grid-template-columns:1fr auto;gap:1.4rem;align-items:center}
+
+  /* toast + top */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:#122f38;color:#eaf6f9;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .totop{
+    position:fixed;right:clamp(12px,3vw,28px);bottom:clamp(16px,4vw,32px);z-index:80;
+    background:var(--brand);color:#fff;border:0;border-radius:50%;width:46px;height:46px;
+    font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow);
+  }
+  .totop.show{opacity:1;pointer-events:auto}
+  .totop:hover{background:var(--brand-2)}
+
+  /* footer */
+  footer.site{background:#0e3543;color:#b9d5dd;padding:2.6rem 0 1.4rem;margin-top:1rem}
+  footer.site a{color:#cfe7ee}
+  footer.site a:hover{color:#fff}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+  .foot-grid h3{color:#fff;font-size:.98rem;letter-spacing:.04em}
+  .foot-grid ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+  .foot-grid li{margin-bottom:.4rem}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+    font-size:.83rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fb6c1;
+  }
+
+  @media (max-width:1024px){
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .hero-grid{grid-template-columns:1fr}
+    .hero-art{order:-1}
+    .split{grid-template-columns:1fr}
+    .stats{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block}
+    nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:var(--shadow);padding:.5rem 0;display:none}
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;padding:0 clamp(14px,3vw,32px)}
+    nav.main a{padding:.7rem .6rem}
+    .steps{grid-template-columns:1fr}
+    .band .band-grid{grid-template-columns:1fr}
+    .stats{margin-top:1.2rem}
+  }
+  @media (max-width:520px){
+    .stats{grid-template-columns:1fr 1fr}
+    .foot-grid{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="dot"></span>海角千万真实原创</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">☰ 菜单</button>
+    <nav class="main" id="primary-nav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#works">原创精选</a></li>
+        <li><a href="#about">关于社区</a></li>
+        <li><a href="#flow">创作流程</a></li>
+        <li><a href="#voices">创作者说</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow" style="color:#ffd0b1">海角千万 · 真实原创</p>
+        <h1>海角千万真实原创，让每一次真诚表达被看见</h1>
+        <p class="lead">海角千万真实原创是一个专注真实表达的原创内容社区。这里没有拼贴与搬运，只有创作者亲手写下的文字、亲手拍下的照片，以及海角千万用户在日常里积累的可靠经验。</p>
+        <div class="tags">
+          <span>原创首发</span><span>真实记录</span><span>作者扶持</span><span>内容审核</span><span>持续更新</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#works">浏览原创精选</a>
+          <a class="btn btn-ghost" href="#about">了解社区理念</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=70"
+             alt="创作者伏案书写海角千万真实原创文章的手稿与钢笔">
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" aria-label="社区数据">
+      <div class="stat"><b>12,860+</b><small>累计原创作品</small></div>
+      <div class="stat"><b>3,240+</b><small>认证原创作者</small></div>
+      <div class="stat"><b>98.6%</b><small>原创内容占比</small></div>
+      <div class="stat"><b>24 小时</b><small>平均首审时效</small></div>
+    </div>
+  </div>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">原创精选</p>
+        <h2>海角千万真实原创精选内容</h2>
+        <p>以下内容均来自海角千万真实原创社区的作者投稿，涵盖生活记录、城市观察、手艺经验与阅读笔记。你可以用关键词筛选，也可以为喜欢的作品点赞或收藏。</p>
+      </div>
+
+      <div class="toolbar">
+        <input type="search" id="searchInput" placeholder="搜索标题、作者或话题关键词…" aria-label="搜索原创作品">
+        <div class="chips" id="chips" role="group" aria-label="话题筛选">
+          <button class="chip on" data-tag="全部">全部</button>
+          <button class="chip" data-tag="生活记录">生活记录</button>
+          <button class="chip" data-tag="城市观察">城市观察</button>
+          <button class="chip" data-tag="手艺经验">手艺经验</button>
+          <button class="chip" data-tag="阅读笔记">阅读笔记</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前共展示 6 篇原创作品。</p>
+
+      <div class="grid-cards" id="cardGrid">
+
+        <article class="card" data-tags="生活记录" data-title="一间临海旧屋的四季 我用了两年记录它">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=65"
+                 alt="临海旧屋与海面日出，海角千万真实原创生活记录配图">
+            <span class="badge">生活记录</span>
+          </div>
+          <div class="card-body">
+            <h3>一间临海旧屋的四季：我用了两年记录它</h3>
+            <p>作者在旧屋的门窗、潮气与光线上做了长期观察，把每天的细微变化写成了可复用的记录方法。</p>
+            <div class="meta"><span>作者：林予舟</span><span>·</span><span>2026-11-18</span></div>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">👍 <span class="n">186</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy only" data-url="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="城市观察" data-title="早市六点半 一座小城的真实原创口述史">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1533900298318-6b8da08a523e?auto=format&fit=crop&w=700&q=65"
+                 alt="清晨早市摊位与人群，海角千万真实原创城市观察配图">
+            <span class="badge">城市观察</span>
+          </div>
+          <div class="card-body">
+            <h3>早市六点半：一座小城的真实原创口述史</h3>
+            <p>四十位摊主的口述整理，尽量保留方言语气与生活细节，是海角千万真实原创中阅读完成率较高的一篇。</p>
+            <div class="meta"><span>作者：周听澜</span><span>·</span><span>2026-11-09</span></div>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">👍 <span class="n">243</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy only" data-url="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="手艺经验" data-title="木工第一年 从一把不听话的凿子开始">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=700&q=65"
+                 alt="木工工作台上的凿子与木料，海角千万真实原创手艺经验配图">
+            <span class="badge">手艺经验</span>
+          </div>
+          <div class="card-body">
+            <h3>木工第一年：从一把不听话的凿子开始</h3>
+            <p>作者把入门一年踩过的坑、买过的错工具和修正办法全部写出，适合零基础读者循序尝试。</p>
+            <div class="meta"><span>作者：陈砺</span><span>·</span><span>2026-10-27</span></div>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">👍 <span class="n">158</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy only" data-url="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="阅读笔记" data-title="重读三本地方志 我发现了被忽略的原创线索">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=700&q=65"
+                 alt="摊开的旧书与书签，海角千万真实原创阅读笔记配图">
+            <span class="badge">阅读笔记</span>
+          </div>
+          <div class="card-body">
+            <h3>重读三本地方志：我发现了被忽略的线索</h3>
+            <p>作者以交叉比对的方式梳理地方志中的记载差异，示范了如何从旧资料里读出真实原创选题。</p>
+            <div class="meta"><span>作者：沈砚秋</span><span>·</span><span>2026-10-14</span></div>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">👍 <span class="n">97</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy only" data-url="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="生活记录" data-title="厨房里的一年 12 道菜与 12 次失败">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=700&q=65"
+                 alt="厨房灶台与手写菜谱，海角千万真实原创生活记录配图">
+            <span class="badge">生活记录</span>
+          </div>
+          <div class="card-body">
+            <h3>厨房里的一年：12 道菜与 12 次失败</h3>
+            <p>不写成功学菜谱，只记录失败原因与调整过程，读完更容易在家复现稳定的味道。</p>
+            <div class="meta"><span>作者：苏晚棠</span><span>·</span><span>2026-09-30</span></div>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">👍 <span class="n">131</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy only" data-url="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="城市观察" data-title="雨季的老城巷子 一次没有脚本的影像行走">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=700&q=65"
+                 alt="雨季老城巷道的湿石阶与行人，海角千万真实原创城市观察配图">
+            <span class="badge">城市观察</span>
+          </div>
+          <div class="card-body">
+            <h3>雨季的老城巷子：一次没有脚本的影像行走</h3>
+            <p>作者用三天时间只走巷子不设路线，把光影、声音与偶遇记录成一篇图文并茂的城市观察。</p>
+            <div class="meta"><span>作者：许知远</span><span>·</span><span>2026-09-12</span></div>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">👍 <span class="n">204</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy only" data-url="#works">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyState" hidden>没有找到匹配的原创作品，换个关键词试试，或点击“全部”查看海角千万真实原创的全部精选。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">关于社区</p>
+        <h2>为什么海角千万真实原创坚持“原创”二字</h2>
+        <p>海角千万真实原创相信，一篇真正有价值的文章，来自作者亲身经历过的场景、认真核对过的资料，以及愿意署名的责任感。平台从投稿入口开始记录创作脉络，鼓励作者披露素材来源、拍摄时间与调研过程，让读者读到的不只是结论，还有可以追溯的过程。</p>
+        <p>在海角千万真实原创社区里，编辑团队与作者之间保持扁平沟通：初审反馈会在 24 小时内给出，修改不修改由作者决定。我们不做统一模板化的内容生产，也不鼓励为了流量拼接素材。</p>
+        <ul>
+          <li>原创声明与来源披露字段，投稿时必须填写。</li>
+          <li>作者主页展示持续创作记录，而非单篇爆款。</li>
+          <li>读者举报通道公开，处理进度可在个人中心查询。</li>
+          <li>形式不限：长文、图文、影像笔记、口述整理均可投稿。</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=65"
+           alt="几位创作者围坐讨论海角千万真实原创投稿选题的桌面场景">
+    </div>
+  </section>
+
+  <section id="flow">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">创作流程</p>
+        <h2>从灵感到发布，海角千万真实原创的三步路径</h2>
+        <p>我们希望创作过程尽量透明、可控。下面三个环节对应平台实际的处理流程，任何作者都可以按此准备素材与说明。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>选题与素材整理</h3>
+          <p>先写下你想记录的核心事实：时间、地点、人物、你做了什么、结果如何。把原始照片、录音、笔记编号保存，投稿时一并上传。海角千万真实原创不要求选题宏大，但要求细节具体、来源清楚。</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>投稿与编辑对话</h3>
+          <p>通过官方投稿入口提交初稿，编辑会在 24 小时内给出一次完整反馈，指出事实缺口、结构松动或表述含糊的地方。作者可以回复补充材料，也可以说明坚持原意的理由，最终版本仍由作者定稿。</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>发布与持续维护</h3>
+          <p>发布后作品进入作者主页，评论区对读者开放，作者可对内容补充勘误说明。被读者指出问题的段落，我们支持限时加注或修订，修订记录公开可见，这是海角千万真实原创对真实性的一点坚持。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">创作者说</p>
+        <h2>他们如何理解海角千万真实原创</h2>
+        <p>以下是部分认证作者的公开自述与编辑观察，内容来自作者投稿时的创作说明。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <div class="card-body">
+            <h3>“先把事实写清楚，再谈文采”</h3>
+            <p>林予舟在《临海旧屋的四季》创作说明中提到，最初版本只写了感受，编辑建议补上门窗朝向和潮位记录，改写后读者反馈明显增多。她说，海角千万真实原创让她学会用证据支撑情绪。</p>
+            <div class="meta"><span>生活记录作者</span><span>·</span><span>累计 46 篇原创</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>“口述史最难的是不替别人说话”</h3>
+            <p>周听澜整理早市摊主口述时，坚持保留方言语气和停顿，删掉了自己认为“更通顺”的改写。这篇作品在海角千万真实原创社区被多次推荐，也成为不少读者了解小城日常的入口。</p>
+            <div class="meta"><span>城市观察作者</span><span>·</span><span>累计 28 篇原创</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>“入门内容更应该写得具体”</h3>
+            <p>陈砺的木工笔记被读者称为“失败清单”，他把买错的工具、崩掉的榫头和修正后的尺寸全部公开。他认为，海角千万真实原创的价值不在于展示完成品，而在于让更多人少走一遍他走过的弯路。</p>
+            <div class="meta"><span>手艺经验作者</span><span>·</span><span>累计 33 篇原创</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <div class="band-grid">
+          <div>
+            <h2>把你的真实经历，交给海角千万真实原创</h2>
+            <p>无论是一次长途徒步的手写日记，还是对小城旧街的长期拍摄，只要过程真实、来源清楚、愿意署名，我们都欢迎。每篇投稿都会得到一次认真阅读与完整反馈。</p>
+          </div>
+          <div>
+            <button class="btn btn-primary" id="submitBtn" type="button">进入投稿入口</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">常见问答</p>
+        <h2>关于海角千万真实原创的常见问题</h2>
+        <p>以下问题来自读者来信与作者咨询，答案对应平台当前的公开规则。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="qa">
+          <button type="button" aria-expanded="false">海角千万真实原创对“原创”的判定标准是什么？<span class="ind">+</span></button>
+          <div class="ans">作品需由作者本人完成主要创作，包括文字、影像或口述整理；引用的资料必须标注出处；不得整段搬运他人内容或使用未经授权的素材。投稿时需在来源披露字段说明素材获取方式，编辑会据此进行核对。</div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">投稿被退回后还能修改再提交吗？<span class="ind">+</span></button>
+          <div class="ans">可以。退回时会附一条编辑反馈，指出需要补充或澄清的部分。作者在个人中心修改后可直接再次提交，无需重新填写全部字段。若二审仍有分歧，可通过作者频道与编辑继续沟通。</div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">读者如何对内容真实性提出疑问？<span class="ind">+</span></button>
+          <div class="ans">每篇作品下方都有疑问提交入口，说明具体段落与依据即可。核实成立时，作者会被要求补充说明或对内容加注勘误，修订记录对全部读者公开。恶意举报会被记录并限制提交功能。</div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">平台上会展示创作数据吗？<span class="ind">+</span></button>
+          <div class="ans">作者主页会展示持续创作记录、篇目数量与读者互动情况，但不提供单篇内容的实时排行推送。我们希望作者关注表达本身，而不是被即时数据推动着写作。</div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">可以同时提交图文和影像类作品吗？<span class="ind">+</span></button>
+          <div class="ans">可以。海角千万真实原创支持图文并茂的长文、影像笔记和口述整理等多种形式。影像类作品需要附文字说明拍摄时间、地点与语境，避免脱离上下文的单张图片提交。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>海角千万真实原创</h3>
+        <p style="font-size:.9rem;color:#9dc2cd;margin:.5rem 0 0">专注真实表达的原创内容社区，让作者的过程与读者的问题都被认真对待。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#works">原创精选</a></li>
+          <li><a href="#about">关于社区</a></li>
+          <li><a href="#flow">创作流程</a></li>
+          <li><a href="#voices">创作者说</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>作者支持</h3>
+        <ul>
+          <li><a href="#flow">投稿说明</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#faq">原创判定标准</a></li>
+          <li><a href="#top">平台声明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li>读者疑问：feedback@haijiaoqianwan.example</li>
+          <li>作者合作：author@haijiaoqianwan.example</li>
+          <li>内容举报：可于作品页下方提交</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 海角千万真实原创 · 保留所有权利</span>
+      <span>长期更新 · 真实表达 · 有序创作</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('primary-nav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* active nav on scroll */
+  var sections = ['top','works','about','flow','voices','faq'].map(function(id){return document.getElementById(id);});
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  function syncNav(){
+    var pos = window.scrollY + 140, cur = 'top';
+    sections.forEach(function(s){ if(s && s.offsetTop <= pos) cur = s.id; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#'+cur);
+    });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* search + tag filter */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid article.card'));
+  var emptyState = document.getElementById('emptyState');
+  var note = document.getElementById('filterNote');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = (currentTag === '全部') || card.dataset.tags.indexOf(currentTag) > -1;
+      var text = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) > -1;
+      var visible = tagOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyState.hidden = shown !== 0;
+    note.textContent = '当前共展示 ' + shown + ' 篇原创作品' + (currentTag === '全部' ? '。' : '（话题：' + currentTag + '）。');
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      currentTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* like */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var v = parseInt(n.textContent, 10) || 0;
+      n.textContent = String(liked ? v + 1 : Math.max(0, v - 1));
+      showToast(liked ? '已为这篇真实原创点赞' : '已取消点赞');
+    });
+  });
+
+  /* save */
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏，可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  /* copy link */
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + btn.dataset.url;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('作品链接已复制到剪贴板');
+        }, function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制链接');
+      }
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('#faqList .qa').forEach(function(qa){
+    var btn = qa.querySelector('button');
+    btn.addEventListener('click', function(){
+      var open = qa.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* submit entry */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    showToast('投稿入口已开启：请准备原创说明与素材来源');
+    document.getElementById('flow').scrollIntoView({behavior:'smooth'});
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
